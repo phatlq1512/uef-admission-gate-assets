@@ -1,0 +1,21 @@
+
+{
+  "id": "./",
+  "name": "UEF ADMISSION GATE",
+  "short_name": "UEF GATE",
+  "description": "Hệ thống nội bộ Trung tâm Tư vấn - Tuyển sinh UEF",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#041d38",
+  "theme_color": "#041d38",
+  "icons": [
+    {
+      "src": "./UEF-ADMISSION-GATE.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
